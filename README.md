@@ -4,6 +4,12 @@
 
 It raises the temperature limit of a Creality Space Pi X4 Lite filament dryer (model DB-06) from 75 °C to 90, 95 or 100 °C, from one Mac app.
 
+## ⚠️ Disclaimer
+
+**This is untested beta code. Use it at your own risk.** It has only been run against a simulated dryer, never a real ST-Link or dryer.
+
+I'm not responsible for melted printers, melted dryers, melted spools, dead boards, voided warranties or any other damage. It comes with no warranty of any kind. Don't leave a modified dryer running unattended.
+
 ## Download
 
 1. Open [Releases](../../releases/latest) and download the `.zip`.
@@ -14,7 +20,6 @@ It needs macOS 14 or later and works on Apple and Intel Macs.
 
 ## Before you start
 
-- **This is a beta.** The Mac app has been tested with a simulated dryer, not yet with a real one.
 - Flashing voids the dryer's warranty, and wrong wiring can destroy its chip. Keep the dryer unplugged from the wall until its case is closed again.
 - Never post the `.bin` files from your backups. They contain Creality's firmware.
 
