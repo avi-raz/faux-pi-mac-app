@@ -1,0 +1,31 @@
+# Faux Pi for Mac
+
+**A Mac fork of [Faux Pi](https://github.com/OzarkVigilanceCommittee/Faux-Pi) by OzarkVigilanceCommittee.** The firmware work, the flashing tools, the safety checks, the guides, the photos and the name are theirs, used with permission. If this helps you, star and thank the original project. They haven't checked this fork, so problems with the Mac app belong here, not there.
+
+It raises the temperature limit of a Creality Space Pi X4 Lite filament dryer (model DB-06) from 75 °C to 90, 95 or 100 °C, from one Mac app.
+
+## Download
+
+1. Open [Releases](../../releases/latest) and download the `.zip`.
+2. Double-click it, then drag **Faux Pi** into Applications.
+3. Open it. It's signed and checked by Apple.
+
+It needs macOS 14 or later and works on Apple and Intel Macs.
+
+## Before you start
+
+- **This is a beta.** The Mac app has been tested with a simulated dryer, not yet with a real one.
+- Flashing voids the dryer's warranty, and wrong wiring can destroy its chip. Keep the dryer unplugged from the wall until its case is closed again.
+- Never post the `.bin` files from your backups. They contain Creality's firmware.
+
+## The wiring guide
+
+![ST-Link 3.3V wiring](images/wiring-stlink-3v3.png)
+![Separate 5V wiring](images/wiring-separate-5v.png)
+
+## Credits
+
+- **[Faux Pi](https://github.com/OzarkVigilanceCommittee/Faux-Pi)** by OzarkVigilanceCommittee. Code under the MIT license, documents and photos under CC BY 4.0.
+- **[creality-dryer-flasher](https://github.com/verhogladov/creality-dryer-flasher)** by Alexey Verhogladov, the original 90 °C mod that inspired Faux Pi, and the source of the separate 5V wiring.
+
+Not affiliated with or endorsed by Creality.
